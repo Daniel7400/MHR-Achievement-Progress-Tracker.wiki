@@ -21,7 +21,7 @@ Another option is to go to the config file location: `.../MonsterHunterRise/refr
 ### 3. Update the mod(s).
 Its possible there was a breaking change made to an update in either this mod or one of its requirements which require you to update.
 
-1. Update the mod.
+1. Update the [mod](https://www.nexusmods.com/monsterhunterrise/mods/3169).
 2. Update the dependencies for this mod:
 - [REFramework](https://www.nexusmods.com/monsterhunterrise/mods/26)
 - [REFramework Direct2D](https://www.nexusmods.com/monsterhunterrise/mods/134)
