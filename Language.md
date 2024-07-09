@@ -37,7 +37,7 @@ Because of the way the language files are stored, and their format, they can be 
 
 ![](https://github.com/Daniel7400/MHR-Bow-Coating-Notifier/assets/8680338/37ecb84b-a604-4d24-aa72-0a8c5998c9cf)
 
-7. Expand the **Script Generated UI** section in the REFramework UI, then expand the **Bow Coating Notifier** section, then **Settings**, and finally **Language**. Once the dropdown is shown select the language file you modified.
+7. Expand the **Script Generated UI** section in the REFramework UI, then expand the **Achievement Progress Tracker** section, then **Settings**, and finally **Language**. Once the dropdown is shown select the language file you modified.
 
 ![image](https://github.com/Daniel7400/MHR-Achievement-Progress-Tracker/assets/8680338/2a1c5cad-2002-4545-afe1-76ce24582b78)
 
