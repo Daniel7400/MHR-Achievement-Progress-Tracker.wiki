@@ -79,4 +79,4 @@ A section dedicated to modifying various aspects about the warning notifications
 ### Language Settings
 A section that contains a dropdown list, with the built in en-US selected as default, that allows you to change the language used in the REFramework mod UI and the notifications. If you would like more information, go check out the [Language](Language) page.
 
-![image](https://github.com/Daniel7400/MHR-Achievement-Progress-Tracker/assets/8680338/13e29d83-6c76-43f1-b928-1714482d2ff8)
+![image](https://github.com/Daniel7400/MHR-Achievement-Progress-Tracker/assets/8680338/662536fe-4be5-4115-88c5-9b34ed7745b1)
