@@ -50,7 +50,7 @@ At the worst case scenario you may want to try uninstalling the game, and then r
 ***
 
 ### 8. If NOTHING else works, file a bug report
-If nothing on this list has helped you and you are sure its a problem with the mod itself, you can create a bug report on this repository or leave a post on the Nexus Mods page. If you do take this route, **PLEASE** include as much detail as you can. Simply saying it doesn't work without any details does nothing for me in terms of being able to identify a potential problem and attempt to fix it.
+If nothing on this list has helped you and you are sure its a problem with the mod itself, you can create a bug report on this repository or leave a post on the [Nexus Mods page](https://www.nexusmods.com/monsterhunterrise/mods/3169). If you do take this route, **PLEASE** include as much detail as you can. Simply saying it doesn't work without any details does nothing for me in terms of being able to identify a potential problem and attempt to fix it.
 - **Description**: A description of the problem you are having. What steps you did to trigger the issue. When it started. Was it always happening. As much information as possible.
 - **OS Info**: What operating system you are running, and ideally the version and build number. _Windows 11 23H2 22631.3527_
 - **PC Specs**: Your main system components, like CPU, amount of RAM, graphics card.
