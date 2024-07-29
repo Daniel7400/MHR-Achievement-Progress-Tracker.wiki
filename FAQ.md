@@ -64,12 +64,23 @@ You can see the full tree of files that are included with the mod below.
  ┗📂images
    ┗📂Achievement_Progress_Tracker
      ┣🖼️1d3f00d8ad0ce2e6ad17d8982b8f2bba08fbb818.jpg
+     ┣🖼️2c7283692778bee7a248c281a9dc164a4a9fb574.jpg
      ┣🖼️2cf0d44a81c431cff3d5e045e001d8d9a6b9d5d1.jpg
+     ┣🖼️6eb187d16158dbee1c7df6b63a54333c949d7d13.jpg
      ┣🖼️12c28189df096e6d1d4a913936d77431635a0d5a.jpg
      ┣🖼️51ff886f1f521f776b3133288f13aa7ceff3f6ee.jpg
+     ┣🖼️74e6123073af676f4eb33a3e44c268ce65dcd1bd.jpg
+     ┣🖼️83f9fa26abadafe3a12d24c9992f66b26b13a960.jpg
+     ┣🖼️310edaaf8de012593573d03f5d1c4e682b6cdfb6.jpg
      ┣🖼️651ae29f3cc7b5c594ebf4d0c4a9c21ea071f1ec.jpg
+     ┣🖼️4293cb2344e8ccc6bef4857b4770e8507699f106.jpg
+     ┣🖼️4438c45e33a48888161f76d3b3615fd85f377f12.jpg
      ┣🖼️26496d8203a5f58878194a9a1b8757cfad4df140.jpg
+     ┣🖼️55804b31f23ba50b6628f5275a282f0beefefd84.jpg
+     ┣🖼️33737246fe5a2f3053d3c54b0e721c056ab4f73f.jpg
      ┣🖼️b32d311bcfe2e40af789c1806716b512fb1ac7f7.jpg
+     ┣🖼️e01d0712b7edc6e403259826e5840740073980c4.jpg
+     ┣🖼️fade54d9440434f91b94466975184973fea475b7.jpg
      ┗🖼️fc85009f4ba5ff9b9f6e81ec63f04942a2512bb7.jpg
 ```
 
