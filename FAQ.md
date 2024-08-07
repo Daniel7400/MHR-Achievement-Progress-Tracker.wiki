@@ -102,7 +102,7 @@ You can find the font files here: `.../MonsterHunterRise/reframework/fonts`
 ***
 
 ### 7. Where are the image files located?
-You can find the font files here: `.../MonsterHunterRise/reframework/images/Achievement_Progress_Tracker/languages`
+You can find the font files here: `.../MonsterHunterRise/reframework/images/Achievement_Progress_Tracker`
 
 ***
 
